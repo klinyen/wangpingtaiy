@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klinyen.github.io/wangpingtaiy/sitemap.xml
